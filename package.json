@@ -7,7 +7,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "prepare": "husky"
+    "prepare": "husky",
+    "commit": "gitmoji -c"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
@@ -16,6 +17,7 @@
   },
   "devDependencies": {
     "daisyui": "^5.5.14",
+    "gitmoji-cli": "^9.7.0",
     "husky": "^9.1.7"
   }
 }
