@@ -1,0 +1,42 @@
+---
+const nav = [
+  { href: "/", label: "Inicio" },
+  { href: "/empresa", label: "Empresa" },
+  { href: "/trabajos", label: "Trabajos" },
+  { href: "/contacto", label: "Contacto" },
+];
+---
+
+<header class="sticky top-0 z-40 bg-base-100/80 backdrop-blur border-b border-base-200">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="navbar px-0">
+      <div class="navbar-start">
+        <a class="flex items-center gap-3" href="/">
+          <img src="/images/logo.png" alt="Galvan" class="h-10 w-auto" />
+          <span class="text-lg font-extrabold tracking-tight">GALVAN</span>
+        </a>
+      </div>
+
+      <div class="navbar-center hidden md:flex">
+        <ul class="menu menu-horizontal px-1">
+          {nav.map((i) => (
+            <li><a href={i.href}>{i.label}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="navbar-end gap-2">
+        <a class="btn btn-primary btn-sm" href="/contacto">Pedir presupuesto</a>
+
+        <div class="dropdown dropdown-end md:hidden">
+          <div tabindex="0" role="button" class="btn btn-ghost btn-sm">☰</div>
+          <ul tabindex="0" class="dropdown-content menu p-2 shadow bg-base-100 rounded-box w-52 mt-2">
+            {nav.map((i) => (
+              <li><a href={i.href}>{i.label}</a></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
