@@ -4,125 +4,165 @@ import Layout from "../layuots/Layuot.astro";
 
 <Layout title="Empresa | Galvan Reformas y Construcciones">
   <!-- HERO -->
-  <section class="bg-base-200">
-    <div class="mx-auto max-w-6xl px-4 py-14">
-      <div class="max-w-3xl space-y-4">
-        <h1 class="text-4xl font-black tracking-tight">Empresa</h1>
-        <p class="text-lg opacity-80">
+  <section class="relative">
+    <div class="absolute inset-0">
+      <img src="/images/logo.png" alt="" class="h-full w-full object-cover" />
+      <div class="absolute inset-0 bg-black/40"></div>
+    </div>
+
+    <div class="relative mx-auto max-w-6xl px-4 py-16">
+      <div class="max-w-3xl reveal">
+        <h1 class="text-4xl font-black tracking-tight text-white">Empresa</h1>
+        <p class="mt-4 text-lg text-white/80">
           En Galvan realizamos reformas y construcciones con un objetivo claro:
           acabados profesionales, comunicación directa y cumplimiento de plazos.
         </p>
 
-        <div class="flex flex-wrap gap-2 pt-2">
-          <span class="badge badge-outline p-3">✔ Presupuesto detallado</span>
-          <span class="badge badge-outline p-3">✔ Trabajo limpio</span>
-          <span class="badge badge-outline p-3">✔ Acabados</span>
-          <span class="badge badge-outline p-3">✔ Seriedad</span>
+        <div class="mt-6 flex flex-wrap gap-2">
+          <span class="badge badge-outline text-white border-white/30"
+            >✔ Presupuesto detallado</span
+          >
+          <span class="badge badge-outline text-white border-white/30"
+            >✔ Trabajo limpio</span
+          >
+          <span class="badge badge-outline text-white border-white/30"
+            >✔ Seriedad</span
+          >
         </div>
       </div>
     </div>
   </section>
 
-  <!-- BLOQUES -->
-  <section class="mx-auto max-w-6xl px-4 py-14">
-    <div class="grid gap-10 md:grid-cols-2 md:items-center">
-      <div class="space-y-4">
-        <h2 class="text-3xl font-extrabold">Cómo trabajamos</h2>
+  <div class="flex flex-wrap gap-2 pt-2">
+    <span class="badge badge-outline p-3">✔ Presupuesto detallado</span>
+    <span class="badge badge-outline p-3">✔ Trabajo limpio</span>
+    <span class="badge badge-outline p-3">✔ Acabados</span>
+    <span class="badge badge-outline p-3">✔ Seriedad</span>
+  </div>
+</Layout>
+
+<!-- BLOQUES -->
+<section class="mx-auto max-w-6xl px-4 py-14">
+  <div class="grid gap-10 md:grid-cols-2 md:items-center">
+    <div class="space-y-4">
+      <h2 class="text-3xl font-extrabold">Cómo trabajamos</h2>
+      <p class="opacity-80">
+        Nos enfocamos en la planificación y en dejarlo todo claro desde el
+        principio. Así evitamos sorpresas y garantizamos un resultado
+        profesional.
+      </p>
+
+      <div class="space-y-3">
+        <div class="card bg-base-100 border border-base-200 shadow-sm">
+          <div class="card-body">
+            <div class="font-semibold">1) Visita y asesoramiento</div>
+            <p class="opacity-80">
+              Revisamos el espacio, escuchamos tu idea y te proponemos opciones
+              realistas.
+            </p>
+          </div>
+        </div>
+
+        <div class="card bg-base-100 border border-base-200 shadow-sm">
+          <div class="card-body">
+            <div class="font-semibold">2) Presupuesto y planificación</div>
+            <p class="opacity-80">
+              Presupuesto detallado y una planificación clara de la obra.
+            </p>
+          </div>
+        </div>
+
+        <div class="card bg-base-100 border border-base-200 shadow-sm">
+          <div class="card-body">
+            <div class="font-semibold">3) Ejecución y control</div>
+            <p class="opacity-80">
+              Orden, limpieza, coordinación y comunicación durante todo el
+              proceso.
+            </p>
+          </div>
+        </div>
+
+        <div class="card bg-base-100 border border-base-200 shadow-sm">
+          <div class="card-body">
+            <div class="font-semibold">4) Entrega y acabados</div>
+            <p class="opacity-80">
+              Remates finales, revisión y entrega con el cliente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD LATERAL -->
+    <div class="card bg-base-100 border border-base-200 shadow-sm">
+      <div class="card-body space-y-4">
+        <h3 class="card-title text-2xl">Servicios</h3>
         <p class="opacity-80">
-          Nos enfocamos en la planificación y en dejarlo todo claro desde el principio.
-          Así evitamos sorpresas y garantizamos un resultado profesional.
+          Reformas y construcción para viviendas, locales y comunidades.
         </p>
 
-        <div class="space-y-3">
-          <div class="card bg-base-100 border border-base-200 shadow-sm">
-            <div class="card-body">
-              <div class="font-semibold">1) Visita y asesoramiento</div>
-              <p class="opacity-80">Revisamos el espacio, escuchamos tu idea y te proponemos opciones realistas.</p>
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div class="card bg-base-200">
+            <div class="card-body py-4">
+              <div class="font-semibold">Reformas integrales</div>
+              <p class="text-sm opacity-80">
+                Planificación, derribos, instalaciones y acabados.
+              </p>
             </div>
           </div>
 
-          <div class="card bg-base-100 border border-base-200 shadow-sm">
-            <div class="card-body">
-              <div class="font-semibold">2) Presupuesto y planificación</div>
-              <p class="opacity-80">Presupuesto detallado y una planificación clara de la obra.</p>
+          <div class="card bg-base-200">
+            <div class="card-body py-4">
+              <div class="font-semibold">Baños y cocinas</div>
+              <p class="text-sm opacity-80">
+                Reformas completas con buen gusto y materiales.
+              </p>
             </div>
           </div>
 
-          <div class="card bg-base-100 border border-base-200 shadow-sm">
-            <div class="card-body">
-              <div class="font-semibold">3) Ejecución y control</div>
-              <p class="opacity-80">Orden, limpieza, coordinación y comunicación durante todo el proceso.</p>
+          <div class="card bg-base-200">
+            <div class="card-body py-4">
+              <div class="font-semibold">Albañilería</div>
+              <p class="text-sm opacity-80">
+                Tabiques, solados, alicatados y reparaciones.
+              </p>
             </div>
           </div>
 
-          <div class="card bg-base-100 border border-base-200 shadow-sm">
-            <div class="card-body">
-              <div class="font-semibold">4) Entrega y acabados</div>
-              <p class="opacity-80">Remates finales, revisión y entrega con el cliente.</p>
+          <div class="card bg-base-200">
+            <div class="card-body py-4">
+              <div class="font-semibold">Construcción</div>
+              <p class="text-sm opacity-80">
+                Obra nueva, ampliaciones y trabajos estructurales.
+              </p>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- CARD LATERAL -->
-      <div class="card bg-base-100 border border-base-200 shadow-sm">
-        <div class="card-body space-y-4">
-          <h3 class="card-title text-2xl">Servicios</h3>
-          <p class="opacity-80">
-            Reformas y construcción para viviendas, locales y comunidades.
-          </p>
-
-          <div class="grid gap-3 sm:grid-cols-2">
-            <div class="card bg-base-200">
-              <div class="card-body py-4">
-                <div class="font-semibold">Reformas integrales</div>
-                <p class="text-sm opacity-80">Planificación, derribos, instalaciones y acabados.</p>
-              </div>
-            </div>
-
-            <div class="card bg-base-200">
-              <div class="card-body py-4">
-                <div class="font-semibold">Baños y cocinas</div>
-                <p class="text-sm opacity-80">Reformas completas con buen gusto y materiales.</p>
-              </div>
-            </div>
-
-            <div class="card bg-base-200">
-              <div class="card-body py-4">
-                <div class="font-semibold">Albañilería</div>
-                <p class="text-sm opacity-80">Tabiques, solados, alicatados y reparaciones.</p>
-              </div>
-            </div>
-
-            <div class="card bg-base-200">
-              <div class="card-body py-4">
-                <div class="font-semibold">Construcción</div>
-                <p class="text-sm opacity-80">Obra nueva, ampliaciones y trabajos estructurales.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="pt-2">
-            <a class="btn btn-primary w-full" href="/contacto">Pedir presupuesto</a>
-          </div>
+        <div class="pt-2">
+          <a class="btn btn-primary w-full" href="/contacto"
+            >Pedir presupuesto</a
+          >
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- CTA FINAL -->
-  <section class="mx-auto max-w-6xl px-4 pb-16">
-    <div class="card bg-base-200">
-      <div class="card-body md:flex md:items-center md:justify-between gap-6">
-        <div>
-          <h2 class="card-title text-2xl">¿Hablamos de tu proyecto?</h2>
-          <p class="opacity-80">Cuéntanos qué necesitas y te orientamos sin compromiso.</p>
-        </div>
-        <div class="card-actions">
-          <a class="btn btn-primary" href="/contacto">Contactar</a>
-          <a class="btn btn-outline" href="/trabajos">Ver trabajos</a>
-        </div>
+<!-- CTA FINAL -->
+<section class="mx-auto max-w-6xl px-4 pb-16">
+  <div class="card bg-base-200">
+    <div class="card-body md:flex md:items-center md:justify-between gap-6">
+      <div>
+        <h2 class="card-title text-2xl">¿Hablamos de tu proyecto?</h2>
+        <p class="opacity-80">
+          Cuéntanos qué necesitas y te orientamos sin compromiso.
+        </p>
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-primary" href="/contacto">Contactar</a>
+        <a class="btn btn-outline" href="/trabajos">Ver trabajos</a>
       </div>
     </div>
-  </section>
-</Layout>
+  </div>
+</section>

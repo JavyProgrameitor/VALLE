@@ -4,133 +4,166 @@ import Layout from "../layuots/Layuot.astro";
 
 <Layout title="Galvan | Reformas y Construcciones">
   <!-- HERO -->
-  <section class="bg-linear-to-b from-base-200 to-base-100">
-    <div class="mx-auto max-w-6xl px-4 py-16">
-      <div class="grid gap-10 md:grid-cols-2 md:items-center">
-        <div class="space-y-6">
-          <h1 class="text-4xl md:text-5xl font-black tracking-tight">
-            Reformas y construcciones con acabados profesionales
-          </h1>
-          <p class="text-lg opacity-80">
-            Presupuesto sin compromiso. Seriedad, plazos y limpieza en obra.
-          </p>
+  <section class="relative">
+    <div class="absolute inset-0">
+      <img
+        src="/works/obra-08.jpg"
+        alt=""
+        class="h-full w-full object-cover"
+        loading="eager"
+        decoding="async"
+      />
+      <div
+        class="absolute inset-0 bg-linear-to-b from-black/40 via-black/30 to-base-100"
+      >
+      </div>
+    </div>
 
-          <div class="flex flex-wrap gap-3">
-            <a class="btn btn-primary" href="/contacto">Pedir presupuesto</a>
-            <a class="btn btn-outline" href="/trabajos">Ver trabajos</a>
-          </div>
+    <div class="relative mx-auto max-w-6xl px-4 py-20">
+      <div class="max-w-2xl reveal">
+        <h1 class="text-4xl md:text-5xl font-black tracking-tight text-white">
+          Reformas y construcciones con acabados profesionales
+        </h1>
+        <p class="mt-4 text-lg text-white/80">
+          Presupuesto sin compromiso. Seriedad, plazos y limpieza en obra.
+        </p>
 
-          <div class="flex flex-wrap gap-3 pt-2">
-            <div class="badge badge-outline p-3">✔ Reformas integrales</div>
-            <div class="badge badge-outline p-3">✔ Baños y cocinas</div>
-            <div class="badge badge-outline p-3">✔ Construcción</div>
-          </div>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a class="btn btn-primary" href="/contacto">Pedir presupuesto</a>
+          <a
+            class="btn btn-outline text-white border-white/40 hover:border-white"
+            href="/trabajos"
+          >
+            Ver trabajos
+          </a>
         </div>
 
-        <!-- Card lateral -->
-        <div class="card bg-base-100 shadow-xl border border-base-200">
-          <div class="card-body">
-            <div class="text-sm font-semibold opacity-70">Pide tu presupuesto</div>
-            <h2 class="card-title">Respuesta rápida</h2>
-            <p class="opacity-80">
-              Cuéntanos qué necesitas y te orientamos sin compromiso.
-            </p>
-            <div class="card-actions justify-end">
-              <a class="btn btn-secondary" href="/contacto">Contactar</a>
-            </div>
-          </div>
+        <div class="mt-6 flex flex-wrap gap-2">
+          <span class="badge badge-outline text-white border-white/30"
+            >✔ Reformas integrales</span
+          >
+          <span class="badge badge-outline text-white border-white/30"
+            >✔ Baños y cocinas</span
+          >
+          <span class="badge badge-outline text-white border-white/30"
+            >✔ Construcción</span
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Card lateral -->
+    <div class="card bg-base-100 shadow-xl border border-base-200">
+      <div class="card-body">
+        <div class="text-sm font-semibold opacity-70">Pide tu presupuesto</div>
+        <h2 class="card-title">Respuesta rápida</h2>
+        <p class="opacity-80">
+          Cuéntanos qué necesitas y te orientamos sin compromiso.
+        </p>
+        <div class="card-actions justify-end">
+          <a class="btn btn-secondary" href="/contacto">Contactar</a>
         </div>
       </div>
     </div>
   </section>
+</Layout>
 
-  <!-- SERVICIOS -->
-  <section class="mx-auto max-w-6xl px-4 py-14">
-    <div class="flex items-end justify-between gap-6">
-      <div>
-        <h2 class="text-3xl font-extrabold">Servicios</h2>
-        <p class="opacity-70 mt-2">Trabajos de reforma y construcción para viviendas, locales y comunidades.</p>
-      </div>
+<!-- SERVICIOS -->
+<section class="mx-auto max-w-6xl px-4 py-14">
+  <div class="flex items-end justify-between gap-6">
+    <div>
+      <h2 class="text-3xl font-extrabold">Servicios</h2>
+      <p class="opacity-70 mt-2">
+        Trabajos de reforma y construcción para viviendas, locales y
+        comunidades.
+      </p>
     </div>
+  </div>
 
-    <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-      {[
-        { title: "Reformas integrales", desc: "Planificación, derribos, instalaciones y acabados." },
-        { title: "Baños y cocinas", desc: "Reformas completas con buen gusto y materiales." },
-        { title: "Albañilería", desc: "Tabiques, alicatados, solados y reparaciones." },
-        { title: "Construcción", desc: "Obra nueva, ampliaciones y trabajos estructurales." },
+  <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+    {
+      [
+        {
+          title: "Reformas integrales",
+          desc: "Planificación, derribos, instalaciones y acabados.",
+        },
+        {
+          title: "Baños y cocinas",
+          desc: "Reformas completas con buen gusto y materiales.",
+        },
+        {
+          title: "Albañilería",
+          desc: "Tabiques, alicatados, solados y reparaciones.",
+        },
+        {
+          title: "Construcción",
+          desc: "Obra nueva, ampliaciones y trabajos estructurales.",
+        },
       ].map((s) => (
         <div class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-lg transition duration-300">
           <div class="card-body">
             <h3 class="card-title">{s.title}</h3>
             <p class="opacity-80">{s.desc}</p>
             <div class="card-actions justify-end">
-              <a class="btn btn-ghost btn-sm" href="/contacto">Pedir info →</a>
+              <a class="btn btn-ghost btn-sm" href="/contacto">
+                Pedir info →
+              </a>
             </div>
           </div>
         </div>
-      ))}
-    </div>
-  </section>
+      ))
+    }
+  </div>
+</section>
 
-  <!-- CONFIANZA -->
-  <section class="mx-auto max-w-6xl px-4 py-14">
-    <div class="grid gap-10 md:grid-cols-2 md:items-center">
-      <div class="space-y-4">
-        <h2 class="text-3xl font-extrabold">Trabajo serio, plazos claros</h2>
-        <p class="opacity-80">
-          Nos centramos en la calidad del acabado, la comunicación durante la obra y la limpieza del trabajo.
-        </p>
-        <ul class="space-y-2">
-          <li class="flex gap-2"><span>✅</span><span>Presupuesto detallado</span></li>
-          <li class="flex gap-2"><span>✅</span><span>Materiales de calidad</span></li>
-          <li class="flex gap-2"><span>✅</span><span>Acabados profesionales</span></li>
-        </ul>
-      </div>
-
-      <div class="card bg-base-200">
-        <div class="card-body">
-          <h3 class="card-title">¿Tienes una idea?</h3>
-          <p class="opacity-80">Te ayudamos a convertirla en un plan de obra realista.</p>
-          <div class="card-actions">
-            <a class="btn btn-primary" href="/contacto">Hablemos</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- GALERÍA (placeholder) -->
-  <section class="mx-auto max-w-6xl px-4 py-14">
-    <div class="flex items-end justify-between gap-6">
-      <div>
-        <h2 class="text-3xl font-extrabold">Trabajos recientes</h2>
-        <p class="opacity-70 mt-2">Subiremos aquí las fotos de Facebook en un grid bonito.</p>
-      </div>
-      <a class="btn btn-outline btn-sm" href="/trabajos">Ver todos</a>
+<!-- CONFIANZA -->
+<section class="mx-auto max-w-6xl px-4 py-14">
+  <div class="grid gap-10 md:grid-cols-2 md:items-center">
+    <div class="space-y-4">
+      <h2 class="text-3xl font-extrabold">Trabajo serio, plazos claros</h2>
+      <p class="opacity-80">
+        Nos centramos en la calidad del acabado, la comunicación durante la obra
+        y la limpieza del trabajo.
+      </p>
+      <ul class="space-y-2">
+        <li class="flex gap-2">
+          <span>✅</span><span>Presupuesto detallado</span>
+        </li>
+        <li class="flex gap-2">
+          <span>✅</span><span>Materiales de calidad</span>
+        </li>
+        <li class="flex gap-2">
+          <span>✅</span><span>Acabados profesionales</span>
+        </li>
+      </ul>
     </div>
 
-    <div class="mt-8 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-      {[1,2,3,4,5,6].map((i) => (
-        <div class="aspect-4/3 rounded-2xl bg-base-200 border border-base-300 overflow-hidden hover:scale-[1.01] transition">
-          <div class="w-full h-full grid place-items-center opacity-60">Foto {i}</div>
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <!-- CTA FINAL -->
-  <section class="mx-auto max-w-6xl px-4 pb-16">
     <div class="card bg-base-200">
-      <div class="card-body md:flex md:items-center md:justify-between">
-        <div>
-          <h2 class="card-title text-2xl">Pide presupuesto sin compromiso</h2>
-          <p class="opacity-80">Cuéntanos tu proyecto y te respondemos lo antes posible.</p>
-        </div>
-        <div class="card-actions mt-4 md:mt-0">
-          <a class="btn btn-primary" href="/contacto">Contactar</a>
+      <div class="card-body">
+        <h3 class="card-title">¿Tienes una idea?</h3>
+        <p class="opacity-80">
+          Te ayudamos a convertirla en un plan de obra realista.
+        </p>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="/contacto">Hablemos</a>
         </div>
       </div>
     </div>
-  </section>
-</Layout>
+  </div>
+</section>
+<!-- CTA FINAL -->
+<section class="mx-auto max-w-6xl px-4 pb-16">
+  <div class="card bg-base-200">
+    <div class="card-body md:flex md:items-center md:justify-between">
+      <div>
+        <h2 class="card-title text-2xl">Pide presupuesto sin compromiso</h2>
+        <p class="opacity-80">
+          Cuéntanos tu proyecto y te respondemos lo antes posible.
+        </p>
+      </div>
+      <div class="card-actions mt-4 md:mt-0">
+        <a class="btn btn-primary" href="/contacto">Contactar</a>
+      </div>
+    </div>
+  </div>
+</section>

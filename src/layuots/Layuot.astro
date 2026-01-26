@@ -25,3 +25,20 @@ const { title = "Galvan | Reformas y Construcciones" } = Astro.props;
     <WhatsAppFAB />
   </body>
 </html>
+
+<script is:inline>
+  const revealEls = document.querySelectorAll(".reveal");
+  const io = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) {
+          e.target.classList.add("is-in");
+          io.unobserve(e.target);
+        }
+      }
+    },
+    { threshold: 0.12 }
+  );
+
+  revealEls.forEach((el) => io.observe(el));
+</script>
