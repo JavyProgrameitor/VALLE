@@ -1,5 +1,5 @@
 {
-  "name": "galvan-web",
+  "name": "valle-web",
   "type": "module",
   "version": "0.0.1",
   "scripts": {
@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
-    "astro": "^5.16.15",
+    "astro": "^6.4.3",
     "tailwindcss": "^4.1.18"
   },
   "devDependencies": {
