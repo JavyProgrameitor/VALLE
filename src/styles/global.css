@@ -1,6 +1,36 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 34rem),
+    radial-gradient(circle at bottom right, rgba(15, 23, 42, 0.14), transparent 30rem),
+    linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(14px);
+}
+
+.section-dark {
+  background:
+    linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(30, 64, 175, 0.9)),
+    radial-gradient(circle at top right, rgba(59, 130, 246, 0.3), transparent 24rem);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
 
 /* scroll reveal (suave y natural) */
 .reveal {
@@ -14,8 +44,10 @@
   transform: translateY(0);
 }
 
-/* respeta reduce motion */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   .reveal {
     opacity: 1;
     transform: none;

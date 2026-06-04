@@ -1,170 +1,110 @@
 ---
-import Layout from "../layuots/Layuot.astro";
+import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout title="A.J.VALLE">
-  <!-- HERO -->
-  <section class="relative">
+<Layout title="A.J.VALLE | PVC, aluminio e hierro inox">
+  <section class="relative overflow-hidden section-dark text-white">
     <div class="absolute inset-0">
-      <img
-        src="/works/pvc-08.jpg"
-        alt=""
-        class="h-full w-full object-cover"
-        loading="eager"
-        decoding="async"
-      />
-      <div
-        class="absolute inset-0 bg-linear-to-b from-black/40 via-black/30 to-base-100"
-      >
-      </div>
+      <img src="/works/pvc-08.jpg" alt="" class="h-full w-full object-cover opacity-35" loading="eager" decoding="async" />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/75 to-slate-950/30"></div>
     </div>
 
-    <div class="relative mx-auto max-w-6xl px-4 py-20">
-      <div class="max-w-2xl reveal">
-        <h1 class="text-4xl md:text-5xl font-black tracking-tight">
-       Creamos en pvc, aluminio o hierro inox para todo tipo de cerramientos, mamparas, mosquiteras etc...
+    <div class="relative mx-auto grid max-w-6xl gap-10 px-4 py-20 md:grid-cols-[1.25fr_.75fr] md:items-center md:py-28">
+      <div class="reveal">
+        <p class="mb-4 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-blue-100">
+          Fabricación e instalación a medida
+        </p>
+        <h1 class="text-balance text-4xl font-black tracking-tight md:text-6xl">
+          Cerramientos en PVC, aluminio y hierro inox con acabado profesional
         </h1>
-        <p class="mt-4 text-lg">
-          Presupuesto sin compromiso. Seriedad, plazos y limpieza en obra.
+        <p class="mt-5 max-w-2xl text-lg text-slate-200">
+          Mamparas, mosquiteras, ventanas, techados y soluciones a medida para viviendas, locales y comunidades.
         </p>
 
         <div class="mt-8 flex flex-wrap gap-3">
-          <a class="btn btn-primary" href="/contacto">Pedir presupuesto</a>
-          <a
-            class="btn btn-outline border-white/40 hover:border-white"
-            href="/trabajos"
-          >
-            Ver trabajos
-          </a>
+          <a class="btn btn-primary shadow-lg" href="/contacto">Pedir presupuesto</a>
+          <a class="btn border-white/40 bg-white/10 text-white hover:bg-white hover:text-slate-950" href="/trabajos">Ver trabajos</a>
         </div>
 
-        <div class="mt-6 flex flex-wrap gap-2">
-          <span class="badge badge-outline text-white border-white/30"
-            >✔ Hierro inox</span
-          >
-          <span class="badge badge-outline text-white border-white/30"
-            >✔ Mamparas</span
-          >
-          <span class="badge badge-outline text-white border-white/30"
-            >✔ Mosquiteras</span
-          >
+        <div class="mt-7 flex flex-wrap gap-2">
+          <span class="badge border-white/30 bg-white/10 text-white">✔ Hierro inox</span>
+          <span class="badge border-white/30 bg-white/10 text-white">✔ Mamparas</span>
+          <span class="badge border-white/30 bg-white/10 text-white">✔ Mosquiteras</span>
+          <span class="badge border-white/30 bg-white/10 text-white">✔ Cerramientos</span>
         </div>
       </div>
-    </div>
 
-    <!-- Card lateral -->
-    <div class="card bg-base-100 shadow-xl border border-base-200">
-      <div class="card-body">
-        <div class="text-sm font-semibold opacity-70">Pide tu presupuesto</div>
-        <h2 class="card-title">Respuesta rápida</h2>
-        <p class="opacity-80">
-          Cuéntanos qué necesitas y te orientamos sin compromiso.
-        </p>
-        <div class="card-actions justify-end">
-          <a class="btn btn-secondary" href="/contacto">Contactar</a>
+      <div class="card glass-card text-slate-900 shadow-2xl reveal">
+        <div class="card-body">
+          <div class="text-sm font-bold text-blue-700">Respuesta rápida</div>
+          <h2 class="card-title text-2xl">¿Tienes una idea?</h2>
+          <p class="text-slate-600">Cuéntanos qué necesitas y te orientamos sin compromiso.</p>
+          <div class="mt-4 grid gap-3">
+            <div class="rounded-2xl bg-slate-100 p-4"><strong>✔</strong> Presupuesto claro</div>
+            <div class="rounded-2xl bg-slate-100 p-4"><strong>✔</strong> Trabajo limpio</div>
+            <div class="rounded-2xl bg-slate-100 p-4"><strong>✔</strong> Materiales de calidad</div>
+          </div>
+          <div class="card-actions mt-4 justify-end">
+            <a class="btn btn-secondary" href="/contacto">Contactar</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-
-<!-- SERVICIOS -->
-<section class="mx-auto max-w-6xl px-4 py-14">
-  <div class="flex items-end justify-between gap-6">
-    <div>
-      <h2 class="text-3xl font-extrabold">Servicios</h2>
-      <p class="opacity-70 mt-2">
-        Trabajos para viviendas, locales y
-        comunidades.
-      </p>
+  <section class="mx-auto max-w-6xl px-4 py-16">
+    <div class="flex items-end justify-between gap-6 reveal">
+      <div>
+        <p class="font-bold uppercase tracking-widest text-blue-700">Servicios</p>
+        <h2 class="mt-2 text-3xl font-extrabold md:text-4xl">Trabajos a medida</h2>
+        <p class="mt-2 max-w-2xl text-slate-600">Soluciones para viviendas, locales y comunidades con diseño resistente y buen acabado.</p>
+      </div>
     </div>
-  </div>
 
-  <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-    {
-      [
-        {
-          title: "Cerramientos en patios",
-          desc: "Planificación,  instalaciones y acabados.",
-        },
-        {
-          title: "Baños y cocinas",
-          desc: "Reformas completas con buen gusto y materiales.",
-        },
-        {
-          title: "Mamparas",
-          desc: "Personliazadas y con los materiales adecuados.",
-        },
-        {
-          title: "Mosquiteras",
-          desc: "Ajustables y echas a medida para ventanas y puertas.",
-        },
+    <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+      {[
+        { title: "Cerramientos", desc: "Patios, terrazas y espacios exteriores bien protegidos.", icon: "🏠" },
+        { title: "Mamparas", desc: "Personalizadas y adaptadas al espacio disponible.", icon: "🚿" },
+        { title: "Mosquiteras", desc: "A medida para ventanas y puertas, cómodas y resistentes.", icon: "🪟" },
+        { title: "Hierro inox", desc: "Soluciones concretas con materiales duraderos.", icon: "⚙️" },
       ].map((s) => (
-        <div class="card bg-base-100 border border-base-200 shadow-sm hover:shadow-lg transition duration-300">
+        <article class="card border border-slate-200 bg-white shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-2xl reveal">
           <div class="card-body">
-            <h3 class="card-title">{s.title}</h3>
-            <p class="opacity-80">{s.desc}</p>
-            <div class="card-actions justify-end">
-              <a class="btn btn-ghost btn-sm" href="/contacto">
-                Pedir info →
-              </a>
+            <div class="text-4xl">{s.icon}</div>
+            <h3 class="card-title text-xl">{s.title}</h3>
+            <p class="text-slate-600">{s.desc}</p>
+            <div class="card-actions justify-end pt-2">
+              <a class="btn btn-ghost btn-sm text-blue-700" href="/contacto">Pedir info →</a>
             </div>
           </div>
-        </div>
-      ))
-    }
-  </div>
-</section>
-
-<!-- CONFIANZA -->
-<section class="mx-auto max-w-6xl px-4 py-14">
-  <div class="grid gap-10 md:grid-cols-2 md:items-center">
-    <div class="space-y-4">
-      <h2 class="text-3xl font-extrabold">Trabajo serio, plazos claros</h2>
-      <p class="opacity-80">
-        Nos centramos en la calidad del acabado, la comunicación durante la obra
-        y la limpieza del trabajo.
-      </p>
-      <ul class="space-y-2">
-        <li class="flex gap-2">
-          <span>✅</span><span>Presupuesto detallado</span>
-        </li>
-        <li class="flex gap-2">
-          <span>✅</span><span>Materiales de calidad</span>
-        </li>
-        <li class="flex gap-2">
-          <span>✅</span><span>Acabados profesionales</span>
-        </li>
-      </ul>
+        </article>
+      ))}
     </div>
+  </section>
 
-    <div class="card bg-base-200">
-      <div class="card-body">
-        <h3 class="card-title">¿Tienes una idea?</h3>
-        <p class="opacity-80">
-          Te ayudamos a convertirla en un plan de obra realista.
-        </p>
-        <div class="card-actions">
-          <a class="btn btn-primary" href="/contacto">Hablemos</a>
+  <section class="section-dark text-white">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:items-center">
+      <div class="space-y-4 reveal">
+        <p class="font-bold uppercase tracking-widest text-blue-200">Confianza</p>
+        <h2 class="text-3xl font-extrabold md:text-4xl">Trabajo serio, plazos claros</h2>
+        <p class="text-slate-200">Nos centramos en la calidad del acabado, la comunicación durante el trabajo y la limpieza en cada instalación.</p>
+        <ul class="space-y-3 text-slate-100">
+          <li>✅ Presupuesto detallado</li>
+          <li>✅ Materiales de calidad</li>
+          <li>✅ Acabados profesionales</li>
+        </ul>
+      </div>
+
+      <div class="card glass-card text-slate-900 shadow-2xl reveal">
+        <div class="card-body">
+          <h3 class="card-title text-2xl">Pide presupuesto sin compromiso</h3>
+          <p class="text-slate-600">Te respondemos rápido por teléfono o WhatsApp.</p>
+          <div class="card-actions mt-4">
+            <a class="btn btn-primary" href="/contacto">Hablemos</a>
+            <a class="btn btn-outline" href="/trabajos">Ver trabajos</a>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
-<!-- CTA FINAL -->
-<section class="mx-auto max-w-6xl px-4 pb-16">
-  <div class="card bg-base-200">
-    <div class="card-body md:flex md:items-center md:justify-between">
-      <div>
-        <h2 class="card-title text-2xl">Pide presupuesto sin compromiso</h2>
-        <p class="opacity-80">
-          Cuéntanos tu proyecto y te respondemos lo antes posible.
-        </p>
-      </div>
-      <div class="card-actions mt-4 md:mt-0">
-        <a class="btn btn-primary" href="/contacto">Contactar</a>
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
 </Layout>

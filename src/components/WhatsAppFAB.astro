@@ -1,14 +1,15 @@
 ---
-const wa1 = "685849317";
+const wa1 = "34685849317";
 ---
 
 <div class="fixed bottom-5 right-5 z-50">
-  <div class="dropdown dropdown-top dropdown-end">
-    <div tabindex="0" role="button" class="btn btn-success shadow-lg">
-      WhatsApp
-    </div>
-    <ul tabindex="0" class="dropdown-content menu p-2 shadow bg-base-100 rounded-box w-56 mb-2">
-      <li><a href={`https://wa.me/${wa1}`} target="_blank" rel="noreferrer">📲 685 849 317</a></li>
-    </ul>
-  </div>
+  <a
+    class="btn btn-success shadow-2xl border border-white/20"
+    href={`https://wa.me/${wa1}`}
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Escribir por WhatsApp"
+  >
+    WhatsApp
+  </a>
 </div>

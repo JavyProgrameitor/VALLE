@@ -1,64 +1,52 @@
 ---
-import Layout from "../layuots/Layuot.astro";
+import Layout from "../layouts/Layout.astro";
 
 const works = [
   { title: "Reforma de patio", place: "Badajoz", src: "/works/pvc-01.jpg" },
   { title: "Escaleras de edificios", place: "Badajoz", src: "/works/pvc-02.jpg" },
   { title: "Mamparas", place: "Badajoz", src: "/works/pvc-03.jpg" },
   { title: "Ventanas", place: "Badajoz", src: "/works/pvc-04.jpg" },
-  { title: "Porterias", place: "Badajoz", src: "/works/pvc-05.jpg" },
+  { title: "Porterías", place: "Badajoz", src: "/works/pvc-05.jpg" },
   { title: "Techados", place: "Badajoz", src: "/works/pvc-06.jpg" },
   { title: "Mosquiteras", place: "Badajoz", src: "/works/pvc-07.jpg" },
 ];
 ---
 
-<Layout title="Trabajos | Valle PVC y ALUMINIO">
-  <!-- HERO -->
-  <section class="relative">
-  <div class="absolute inset-0">
-    <img src="/works/pvc-09.jpg" alt="" class="h-full w-full object-cover" />
-    <div class="absolute inset-0 bg-black/30"></div>
-    <div class="absolute inset-0 bg-linear-to-b from-black/30 to-base-100"></div>
-  </div>
-
-  <div class="relative mx-auto max-w-6xl px-4 py-16">
-    <div class="max-w-3xl reveal">
-      <h1 class="text-4xl font-black tracking-tight">Trabajos</h1>
-      <p class="mt-4 text-lg">
-        Algunos proyectos recientes.
-      </p>
+<Layout title="Trabajos | Valle PVC y aluminio">
+  <section class="relative overflow-hidden section-dark text-white">
+    <div class="absolute inset-0">
+      <img src="/works/pvc-09.jpg" alt="" class="h-full w-full object-cover opacity-35" />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/75 to-slate-950/40"></div>
     </div>
-  </div>
-</section>
 
+    <div class="relative mx-auto max-w-6xl px-4 py-20">
+      <div class="max-w-3xl reveal">
+        <p class="mb-4 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold">Galería</p>
+        <h1 class="text-4xl font-black tracking-tight md:text-5xl">Trabajos realizados</h1>
+        <p class="mt-4 text-lg text-slate-200">Algunos proyectos recientes de cerramientos, mamparas, ventanas y soluciones a medida.</p>
+      </div>
+    </div>
+  </section>
 
-  <!-- GALERÍA -->
-  <section class="mx-auto max-w-6xl px-4 py-10">
-    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+  <section class="mx-auto max-w-6xl px-4 py-14">
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {works.map((w) => (
-        <article class="group card bg-base-100 border border-base-200 shadow-sm hover:shadow-lg transition duration-300">
+        <article class="group card overflow-hidden border border-slate-200 bg-white shadow-xl transition duration-300 hover:-translate-y-1 hover:shadow-2xl reveal">
           <figure class="relative overflow-hidden">
-            <div class="aspect-4/3 bg-base-200">
-              <img
-                src={w.src}
-                class="h-full w-full object-cover opacity-0"
-                onload="this.classList.remove('opacity-0')"
-              />
+            <div class="aspect-4/3 bg-slate-200">
+              <img src={w.src} alt={w.title} class="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
             </div>
-
-            <!-- Overlay -->
-            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-300 bg-gradient-to-t from-black/60 to-transparent"></div>
-
-            <!-- Texto -->
-            <div class="absolute bottom-0 left-0 right-0 p-4 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition duration-300">
-
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent opacity-80"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-4 text-white">
+              <p class="text-sm text-slate-200">{w.place}</p>
+              <h2 class="text-xl font-black">{w.title}</h2>
             </div>
           </figure>
 
           <div class="card-body">
-            <h2 class="card-title">{w.title}</h2>
+            <p class="text-slate-600">Trabajo a medida con instalación profesional.</p>
             <div class="card-actions justify-end">
-              <a class="btn btn-ghost btn-sm" href="/contacto">Pedir presupuesto →</a>
+              <a class="btn btn-primary btn-sm" href="/contacto">Pedir presupuesto →</a>
             </div>
           </div>
         </article>
@@ -66,13 +54,12 @@ const works = [
     </div>
   </section>
 
-  <!-- CTA FINAL -->
   <section class="mx-auto max-w-6xl px-4 pb-16">
-    <div class="card bg-base-200">
-      <div class="card-body md:flex md:items-center md:justify-between gap-6">
+    <div class="card section-dark text-white shadow-2xl">
+      <div class="card-body gap-6 md:flex md:items-center md:justify-between">
         <div>
           <h2 class="card-title text-2xl">¿Quieres un presupuesto?</h2>
-          <p class="opacity-80">Te respondemos rápido por teléfono o WhatsApp.</p>
+          <p class="text-slate-200">Te respondemos rápido por teléfono o WhatsApp.</p>
         </div>
         <div class="card-actions">
           <a class="btn btn-primary" href="/contacto">Contactar</a>

@@ -1,40 +1,35 @@
 ---
-import Layout from "../layuots/Layuot.astro";
+import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout title="Contacto | A.J.VALLE">
-  <!-- HERO CONTACTO -->
-  <section class="relative">
+  <section class="relative overflow-hidden section-dark text-white">
     <div class="absolute inset-0">
-      <img src="/works/pvc-10.jpg" alt="" class="h-full w-full object-cover" />
-      <div class="absolute inset-0 bg-black/40"></div>
-      <div class="absolute inset-0 bg-linear-to-b from-black/30 via-black/20 to-base-100"></div>
+      <img src="/works/pvc-10.jpg" alt="" class="h-full w-full object-cover opacity-35" />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/75 to-slate-950/40"></div>
     </div>
 
-    <div class="relative mx-auto max-w-6xl px-4 py-16">
+    <div class="relative mx-auto max-w-6xl px-4 py-20">
       <div class="max-w-2xl space-y-4 reveal">
-        <h1 class="text-4xl font-black tracking-tight text-white">
-          Contacta con A.J.VALLE
-        </h1>
-        <p class="text-lg text-white">
-          Cuéntanos tu proyecto  y te responderemos lo antes posible.
-          Presupuesto sin compromiso.
-        </p>
-
+        <p class="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold">Contacto directo</p>
+        <h1 class="text-4xl font-black tracking-tight md:text-5xl">Contacta con A.J.VALLE</h1>
+        <p class="text-lg text-slate-200">Cuéntanos tu proyecto y te responderemos lo antes posible. Presupuesto sin compromiso.</p>
         <div class="flex flex-wrap gap-2 pt-2">
-          <a class="btn btn-primary btn-sm" href="tel:+34647277371">Llamar 685 849 317</a>
+          <a class="btn btn-primary" href="tel:+34685849317">Llamar 685 849 317</a>
+          <a class="btn border-white/40 bg-white/10 text-white hover:bg-white hover:text-slate-950" href="https://wa.me/34685849317" target="_blank" rel="noreferrer">WhatsApp</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTENIDO -->
-  <section class="mx-auto max-w-6xl px-4 py-14">
+  <section class="mx-auto max-w-6xl px-4 py-16">
     <div class="grid gap-12 md:grid-cols-2">
-      <!-- FORMULARIO -->
-      <div class="card bg-base-100 border border-base-200 shadow-sm reveal">
+      <div class="card border border-slate-200 bg-white shadow-2xl reveal">
         <div class="card-body space-y-4">
-          <h2 class="card-title text-2xl">Solicita presupuesto</h2>
+          <div>
+            <p class="font-bold uppercase tracking-widest text-blue-700">Formulario</p>
+            <h2 class="card-title text-2xl">Solicita presupuesto</h2>
+          </div>
 
           <form class="space-y-4">
             <div class="form-control">
@@ -54,46 +49,33 @@ import Layout from "../layuots/Layuot.astro";
 
             <div class="form-control">
               <label class="label"><span class="label-text">Cuéntanos tu proyecto</span></label>
-              <textarea
-                class="textarea textarea-bordered min-h-[120px]"
-                placeholder="Ej: reforma integral de piso, baño, cocina, obra nueva…"
-                required></textarea>
+              <textarea class="textarea textarea-bordered min-h-[120px]" placeholder="Ej: cerramiento, mampara, mosquitera, ventana…" required></textarea>
             </div>
 
-            <div class="form-control pt-2">
-              <button class="btn btn-primary w-full">Enviar solicitud</button>
-            </div>
-
-            <p class="text-xs opacity-60">
-              Al enviar aceptas que contactemos contigo para responder a tu solicitud.
-            </p>
+            <button class="btn btn-primary w-full">Enviar solicitud</button>
+            <p class="text-xs text-slate-500">Al enviar aceptas que contactemos contigo para responder a tu solicitud.</p>
           </form>
         </div>
       </div>
 
-      <!-- INFO CONTACTO -->
-      <div class="space-y-8 reveal">
+      <div class="space-y-6 reveal">
         <div>
-          <h3 class="text-xl font-bold">Contacto directo</h3>
-          <p class="opacity-80 mt-2">
-            Si lo prefieres, puedes llamarnos o escribirnos por WhatsApp.
-          </p>
+          <p class="font-bold uppercase tracking-widest text-blue-700">Información</p>
+          <h3 class="mt-2 text-2xl font-extrabold">Contacto directo</h3>
+          <p class="mt-2 text-slate-600">También puedes llamarnos o escribirnos por WhatsApp.</p>
         </div>
 
-        <div class="grid gap-4">
-          <a href="tel:+34685849317" class="card bg-base-100 border border-base-200 hover:shadow-md transition">
-            <div class="card-body">
-              <div class="font-semibold">📞 Teléfono</div>
-              <div class="text-lg font-bold">685849317</div>
-            </div>
-          </a>
-        </div>
+        <a href="tel:+34685849317" class="card border border-slate-200 bg-white shadow-lg transition hover:-translate-y-1 hover:shadow-2xl">
+          <div class="card-body">
+            <div class="font-semibold text-slate-600">📞 Teléfono</div>
+            <div class="text-2xl font-black">685 849 317</div>
+          </div>
+        </a>
 
-        <!-- CONFIANZA -->
-        <div class="card bg-base-200">
+        <div class="card section-dark text-white shadow-2xl">
           <div class="card-body">
             <h3 class="card-title">¿Por qué A.J.VALLE?</h3>
-            <ul class="space-y-2 opacity-80">
+            <ul class="space-y-2 text-slate-200">
               <li>✔ Presupuesto claro y detallado</li>
               <li>✔ Cumplimiento de plazos</li>
               <li>✔ Acabados profesionales</li>
